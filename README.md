@@ -2,7 +2,7 @@
 
 This project predicts CSAT scores (1 to 5) for Flipkart customer support tickets using machine learning. It includes data cleaning, exploratory analysis, hypothesis testing, and two models (tuned Random Forest and Logistic Regression).
 
-**Notebook:** `Flipkart_Capstone.ipynb` ([open on Google Colab](https://colab.research.google.com/drive/1t-ghiiySXMCafW6xNrcXSkKPlSwdv1i2))
+**Notebook:** `Flipkart_Capstone.ipynb` ([open on Google Colab](https://colab.research.google.com/drive/1_pelCbkUCaM1l8WLBHWLIgnBj9Uh-kCL))
 
 **Dataset:** `Customer_support_data.csv`
 
